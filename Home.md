@@ -1,6 +1,8 @@
 Welcome to the Axel-Framework wiki!
 
 _**A**ctive **X**ML **E**xtension **L**anguage Framework_
+
+![](http://axelframework.com/axel-war/images/blocks.png)
 [Axel Web Site](http://xmlactions.org)
 
 The AXEL Framework is a comprehensive suite of tools for building web-sites. Using the framework reduces and may even remove the need for server side code.
